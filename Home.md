@@ -1,0 +1,5 @@
+# Hospitality Software
+To thrive and propel forward in the hospitality industry, your business needs smart solutions that make it easy to manage guest and staff expectations. The right [Hospitality Software](https://www.ibsplc.com/product/hospitality-solutions) can help your business leverage loyalty,  revenue management, and machine learning inputs and can take hotel distribution and guest sales to a whole new level. With the right platform and tools, you can create truly unique and personalized guest experiences anywhere in the customer journey.
+
+If you are a  hotel owner, experience provider, or travel seller, you can create an unforgettable experience for your guests and customers with iHospitality by IBS Software. This omnichannel hospitality software will help you execute and automate a sophisticated strategy of “demand management”, for transient and group segments, hotel rooms, and on-site experiences, across direct and third-party channels. Use iHospitality to manage all aspects of your daily operations so that you, your staff, and your guests can connect with each other at every step of the buyer journey.
+
